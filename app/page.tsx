@@ -54,7 +54,7 @@ export default function Home() {
       <a href="#overview" className="skip-link">Skip to research overview</a>
       <header className="site-header">
         <a className="brand lambda" href="#top" aria-label="Lambda zero home"><LambdaMark /></a>
-        <nav aria-label="Primary navigation"><a href="#overview">Overview</a><a href="#demos">Demos</a><a href="#data">Data</a><a href="#training">Method</a><a href="#evaluation">Results</a></nav>
+        <nav aria-label="Primary navigation"><a href="#news">News</a><a href="#overview">Overview</a><a href="#demos">Demos</a><a href="#data">Data</a><a href="#training">Method</a><a href="#evaluation">Results</a></nav>
       </header>
       <section className="hero" id="top">
         <HeroReport />
@@ -72,6 +72,25 @@ export default function Home() {
           </div>
           <div className="hero-actions"><a className="button quiet" href="#humanverse-gallery">Explore HumanVerse <span aria-hidden="true">↓</span></a><a className="button quiet" href="#demos">Explore the tasks <svg className="button-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14m-6-6 6 6 6-6" /></svg></a><a className="button quiet" href="#report-video">Watch video <span aria-hidden="true">↓</span></a></div>
         </div>
+      </section>
+      <section className="content-section news-section" id="news" aria-labelledby="news-heading">
+        <h2 className="section-label" id="news-heading">News</h2>
+        <ol className="news-list">
+          <li className="news-item">
+            <time dateTime="2026-12-08">2026.12.08</time>
+            <div>
+              <h3>λ₀ ranks 3rd overall on <a href="https://locomanilab.github.io/leaderboard.html" target="_blank" rel="noreferrer">LocoManiLab <span aria-hidden="true">↗</span></a></h3>
+              <p><strong>38.7% success</strong> across 234 tasks. Thanks to the LocoManiLab team for running the evaluation!</p>
+            </div>
+          </li>
+          <li className="news-item">
+            <time dateTime="2026-12-07">2026.12.07</time>
+            <div>
+              <h3>λ₀ ranks 1st on <a href="https://symbiosis-robotics.github.io/HUMANO/benchmark.html" target="_blank" rel="noreferrer">HUMANO Joint <span aria-hidden="true">↗</span></a></h3>
+              <p>Leading both ID and OOD with <strong>38.1% ID / 22.6% OOD success</strong>, using one policy across all eight suites. Thanks to the HUMANO / Symbiosis Robotics team for running the evaluation!</p>
+            </div>
+          </li>
+        </ol>
       </section>
       <section className="thesis" id="overview">
         <div className="teaser-intro"><h2 className="section-label">Research overview</h2><p>HumanVerse pairs 500 hours of human activity with whole-body motion. Alignment and three-stage training turn that experience into humanoid loco-manipulation.</p></div>

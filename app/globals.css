@@ -622,3 +622,19 @@ footer { min-height: 96px; padding: 24px max(var(--page-gutter),calc((100vw - va
 
 .related-citations { margin-top: 24px; }
 .related-citations > summary { padding: 12px 0; color: var(--purple); font: 600 15px/1.5 var(--sans); cursor: pointer; }
+
+/* Latest benchmark announcements. */
+.news-section { padding-block: clamp(40px, 5vw, 72px); border-bottom: 1px solid var(--line); }
+.news-list { margin: 0; padding: 0; list-style: none; }
+.news-item { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 28px; padding-block: 24px; border-top: 1px solid var(--line); }
+.news-item time { padding-top: 5px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.news-item h3 { margin: 0 0 8px; font-size: clamp(18px, 1.7vw, 23px); line-height: 1.4; font-weight: 550; letter-spacing: -.02em; }
+.news-item h3 a { color: var(--purple); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.news-item h3 a:hover { color: var(--ink); }
+.news-item p { max-width: 940px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.news-item strong { color: var(--ink); font-weight: 600; }
+@media (max-width: 640px) {
+  .news-section { padding-block: 40px; }
+  .news-item { grid-template-columns: minmax(0, 1fr); gap: 8px; padding-block: 20px; }
+  .news-item time { padding-top: 0; }
+}

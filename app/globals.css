@@ -638,3 +638,13 @@ footer { min-height: 96px; padding: 24px max(var(--page-gutter),calc((100vw - va
   .news-item { grid-template-columns: minmax(0, 1fr); gap: 8px; padding-block: 20px; }
   .news-item time { padding-top: 0; }
 }
+
+/* Official Alibaba wordmark: https://www.alibabagroup.com/ */
+.affiliation-group a { display: inline-flex; align-items: center; vertical-align: middle; }
+.alibaba-logo { display: block; width: 124px; height: auto; }
+.data-collection-contact { margin: -24px 0 40px; color: var(--muted); line-height: 1.7; }
+.data-collection-contact small { font-size: 12px; }
+.data-collection-contact a { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .data-collection-contact { margin-top: -16px; }
+}

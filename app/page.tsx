@@ -63,7 +63,7 @@ export default function Home() {
         <div className="hero-content">
           <h1><span className="hero-title">Scaling Open-World Egocentric Human Data <br />for Humanoid Loco-Manipulation</span></h1>
           <div className="hero-team" role="img" aria-label="Lambda-humanoid Team"><LambdaMark /><span aria-hidden="true">Team</span></div>
-          <p className="hero-affiliation"><span className="affiliation-org">Alibaba Token Hub<img className="affiliation-logo" src="/figures/affiliations/tongyi.png" alt="Tongyi logo" width={28} height={28} /></span><span className="affiliation-and">and</span><span className="affiliation-org">Amap<img className="affiliation-logo" src="/figures/affiliations/amap.png" alt="Amap logo" width={28} height={28} /></span><span className="affiliation-group">Alibaba Group</span></p>
+          <p className="hero-affiliation"><span className="affiliation-org">Alibaba Token Hub<img className="affiliation-logo" src="/figures/affiliations/tongyi.png" alt="Tongyi logo" width={28} height={28} /></span><span className="affiliation-and">and</span><span className="affiliation-org">Amap<img className="affiliation-logo" src="/figures/affiliations/amap.png" alt="Amap logo" width={28} height={28} /></span><span className="affiliation-group"><a href="https://www.alibabagroup.com/" target="_blank" rel="noreferrer"><img className="alibaba-logo" src="/figures/affiliations/alibaba.png" alt="Alibaba Group" width={124} height={16} /></a></span></p>
           <div className="hero-resources" role="group" aria-label="Research resources">
             <a className="resource-link resource-report" href="https://arxiv.org/pdf/2610.18950" target="_blank" rel="noreferrer"><ResourceIcon kind="report" /><span>Report</span><ResourceIcon kind="external" /></a>
             <a className="resource-link" href="https://github.com/LambdaHumanoid/openlambda" target="_blank" rel="noreferrer"><ResourceIcon kind="github" /><span>GitHub</span><ResourceIcon kind="external" /></a>
@@ -90,6 +90,20 @@ export default function Home() {
               <p>Leading both ID and OOD with <strong>38.1% ID / 22.6% OOD success</strong>, using one policy across all eight suites. Thanks to the HUMANO / Symbiosis Robotics team for running the evaluation!</p>
             </div>
           </li>
+          <li className="news-item">
+            <time dateTime="2026-11-26">2026.11.26</time>
+            <div>
+              <h3><a href="https://github.com/LambdaHumanoid/openlambda" target="_blank" rel="noreferrer">OpenLambda full release <span aria-hidden="true">↗</span></a></h3>
+              <p>Training and inference code, human data collection and alignment tools, pretrained checkpoints, and the SIMPLE evaluation pipeline are now available.</p>
+            </div>
+          </li>
+          <li className="news-item">
+            <time dateTime="2026-11-11">2026.11.11</time>
+            <div>
+              <h3>Onboard SONIC deployment with <a href="https://github.com/LambdaHumanoid/OnboardMimic" target="_blank" rel="noreferrer">OnboardMimic <span aria-hidden="true">↗</span></a></h3>
+              <p>Run SONIC directly on Unitree G1’s Jetson, with onboard deployment tools, desktop/mobile controls, and PICO whole-body teleoperation.</p>
+            </div>
+          </li>
         </ol>
       </section>
       <section className="thesis" id="overview">
@@ -111,6 +125,7 @@ export default function Home() {
       <section className="content-section data-section" id="data">
         <div className="section-intro"><div><p className="section-label">HumanVerse</p><h2>Capture the body.<br />Keep the context.</h2></div><p>500 hours of robot-free capture across open-world scenes and tasks, pairing egocentric video with synchronized whole-body and hand motion.</p></div>
         <HumanVerseAnimation />
+        <p className="data-collection-contact"><small>For whole-body data collection requests, contact <a href="mailto:phys_ai_data@service.alibaba.com">phys_ai_data@service.alibaba.com</a>.</small></p>
         <div className="dataset-motion" id="humanverse-gallery"><HeroMotion /></div>
           <div className="dataset-motion dataset-retargeting"><HeroMotion comparison /></div>
         <div className="modality-columns"><article><h3>Egocentric vision</h3><p>A neck-mounted GoPro records first-person RGB at a height matched to the robot camera, retaining the objects and surroundings that give actions their context.</p></article><article><h3>24 body joints</h3><p>Wearable PICO tracking captures global displacement, posture, and coordinated body motion on a synchronized timeline.</p></article><article><h3>21 joints per hand</h3><p>Image-based hand reconstruction estimates articulated hand geometry, complementing directly tracked body motion.</p></article></div>

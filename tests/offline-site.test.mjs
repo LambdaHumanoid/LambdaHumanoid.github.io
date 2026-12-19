@@ -14,10 +14,10 @@ test('GitHub Pages root serves the project directly with local resources', async
   for (const asset of new Set(assets)) await access(new URL(asset, siteRoot));
 });
 
-test('offline page has local resources, nine demos, and neutral project branding', async () => {
+test('offline page has local resources, nine demos, and no submission placeholders', async () => {
   const html = await readFile(new URL('index.html', root), 'utf8');
   assert.match(html, /<title>λ₀: Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation<\/title>/);
-  assert.doesNotMatch(html, /ICLR|Anonymous submission|Anonymous Authors|submission-badge|submission-footer/i);
+  assert.doesNotMatch(html, /Anonymous submission|Anonymous Authors|submission-badge|submission-footer/i);
   assert.doesNotMatch(html, /Video coming soon/);
   assert.equal((html.match(/href="https:\/\/arxiv\.org\/pdf\/2610\.18950"/g) ?? []).length, 1);
   assert.equal((html.match(/class="demo-video"/g) ?? []).length, 9);
@@ -26,7 +26,7 @@ test('offline page has local resources, nine demos, and neutral project branding
   for (const asset of new Set(assets)) await access(new URL(asset, root));
   for (const asset of ['offline/page.js', 'offline/page.css']) {
     const text = await readFile(new URL(asset, root), 'utf8');
-    assert.doesNotMatch(text, /Anonymous submission|ICLR 2027|submission-badge|submission-footer/);
+    assert.doesNotMatch(text, /Anonymous submission|submission-badge|submission-footer/);
   }
 });
 

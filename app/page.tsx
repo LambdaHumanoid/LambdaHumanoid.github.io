@@ -79,7 +79,7 @@ export default function Home() {
           <li className="news-item">
             <time dateTime="2026-12-19">2026.12.19</time>
             <div>
-              <h3><a href="https://arxiv.org/abs/2610.18950" target="_blank" rel="noreferrer">λ₀</a> and <a href="https://arxiv.org/abs/2609.37181" target="_blank" rel="noreferrer">EgoHumanoid-V2</a> accepted to <a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noreferrer">ICLR 2027 <span aria-hidden="true">↗</span></a></h3>
+              <h3><a href="https://arxiv.org/abs/2610.00438" target="_blank" rel="noreferrer">λ₀</a> and <a href="https://arxiv.org/abs/2609.37181" target="_blank" rel="noreferrer">EgoHumanoid-V2</a> accepted to <a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noreferrer">ICLR 2027 <span aria-hidden="true">↗</span></a></h3>
               <p>See you in California!</p>
             </div>
           </li>
